@@ -6,7 +6,7 @@
 // no verified profile URL yet.
 
 export const SITE = "https://malaymishra.com";
-export const EMAIL = "hi.malay879@gmail.com";
+export const EMAIL = "hi@malaymishra.com";
 export const RESUME = "https://cv.malaymishra.com";
 // experience.json / skills.json live here so content updates skip a redeploy.
 export const DATA_BASE = "https://raw.githubusercontent.com/hi-malay/portfolio-data/refs/heads/main";

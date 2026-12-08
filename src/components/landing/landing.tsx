@@ -38,7 +38,7 @@ function derive(profile?: TProfile) {
 	const role = personal?.currentRole ?? "Fullstack Engineer";
 	const titles = (personal?.title ?? "Engineer | Architect | Creator").split("|").map((s) => s.trim());
 	const about = personal?.about ?? personal?.tagline ?? "";
-	const email = personal?.displayEmail ?? personal?.emails?.[0] ?? "hi.malay879@gmail.com";
+	const email = personal?.displayEmail ?? personal?.emails?.[0] ?? "hi@malaymishra.com";
 	const meeting = extra.meeting ?? links.get("meet") ?? `mailto:${email}`;
 	const resume = extra.resume ?? links.get("cv") ?? "#";
 	const location = personal?.location?.city ?? personal?.location?.full ?? "";

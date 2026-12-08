@@ -21,7 +21,7 @@ The site is a single-page Next.js app with a WebGL particle scene that morphs be
 - [Contact](https://malaymishra.com/#contact): contact links
 
 ## Contact
-- Email: hi.malay879@gmail.com
+- Email: hi@malaymishra.com
 - [LinkedIn](https://linkedin.com/in/mmalay)
 - [GitHub](https://github.com/hi-malay)
 - [Instagram](https://instagram.com/hi.malay.a)
