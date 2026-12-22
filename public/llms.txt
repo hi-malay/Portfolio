@@ -35,6 +35,8 @@ The site is a single-page Next.js app with a WebGL particle scene that morphs be
 - [code.malaymishra.com](https://code.malaymishra.com/): machine coding challenges (React)
 - [thikana.malaymishra.com](https://thikana.malaymishra.com/): AI chat popup demo
 - [thikanaa on npm](https://www.npmjs.com/package/thikanaa): published package
+- [Cerebro](https://github.com/hi-malay/cerebro): agentic AI backend (LangGraph, Qdrant, Neo4j) behind Thikanaa
+- [Stockping](https://stockping-beryl.vercel.app/): restock alerts for Blinkit, Zepto and Instamart on Telegram
 
 ## Tech
 Next.js 16, React 19, Tailwind CSS 4, Three.js (WebGL GPGPU particle system), GSAP + ScrollTrigger + ScrollSmoother + SplitText.
