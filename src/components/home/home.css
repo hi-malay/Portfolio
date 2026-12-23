@@ -781,7 +781,7 @@ html[data-theme="dark"] .icon-sun {
 	object-fit: cover;
 	/* Card crops top/bottom; bias low so it frames me, not the wall above. */
 	object-position: 50% 65%;
-	filter: grayscale(1) contrast(1.08);
+	/* grayscale is baked into malay-bw.jpg: a CSS filter here re-renders every frame of the scroll fly-in */
 }
 
 .bio-right {
